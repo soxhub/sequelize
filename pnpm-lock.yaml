@@ -226,8 +226,8 @@ importers:
         specifier: 24.19.2
         version: 24.19.2
       '@types/validator':
-        specifier: 13.15.10
-        version: 13.15.10
+        specifier: 13.15.11
+        version: 13.15.11
       big-integer:
         specifier: 1.6.52
         version: 1.6.52
@@ -653,8 +653,8 @@ packages:
   '@types/node@24.19.2':
     resolution: {integrity: sha512-93d49wCWJkCyN87MxLpNN6KXPCwFw7bVUg79mGUV1OS40JGWwVCr8n61DXCSqz7CV6/VfPkb7xec7uP2M+QHWQ==}
 
-  '@types/validator@13.15.10':
-    resolution: {integrity: sha512-T8L6i7wCuyoK8A/ZeLYt1+q0ty3Zb9+qbSSvrIVitzT3YjZqkTZ40IbRsPanlB4h1QB3JVL1SYCdR6ngtFYcuA==}
+  '@types/validator@13.15.11':
+    resolution: {integrity: sha512-Hpk1k5wmmbVyQSJMDrr6p0BAoXEXQGwrruN6XIINxbN2EAK5RKhajZSWs3xqSSfU4+i/NhtF3EzlHE+KQt6n0Q==}
 
   '@typescript/typescript-aix-ppc64@7.0.2':
     resolution: {integrity: sha512-MTKKkWB7p/0E9xi1d1tHtZ5PiLkGEMIq88pK2CubZjOsLtYTLqhgIgi6zepFa+9GHZ6h05NMCkQxGKiPXMxXtQ==}
@@ -1450,7 +1450,7 @@ snapshots:
     dependencies:
       undici-types: 7.24.6
 
-  '@types/validator@13.15.10': {}
+  '@types/validator@13.15.11': {}
 
   '@typescript/typescript-aix-ppc64@7.0.2':
     optional: true

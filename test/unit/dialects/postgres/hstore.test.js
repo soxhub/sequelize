@@ -46,7 +46,7 @@ describe('[POSTGRES Specific] hstore', () => {
     });
 
     it('should handle a string with double quotes correctly', () => {
-      expect(hstore.parse('"foo"=>"\\\"\\\"a\\\""')).to.deep.equal({ foo: '""a"' });
+      expect(hstore.parse('"foo"=>"\\"\\"a\\""')).to.deep.equal({ foo: '""a"' });
     });
 
     it('should handle a string with single quotes correctly', () => {

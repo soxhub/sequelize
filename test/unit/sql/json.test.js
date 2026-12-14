@@ -100,6 +100,19 @@ if (current.dialect.supports.JSON) {
           );
         });
 
+        it('condition object escapes string values', () => {
+          expectsql(sql.whereItemQuery(undefined, Sequelize.json({ profile: { name: "x' OR 1=1 --" } })), {
+            postgres: "(\"profile\"#>>'{name}') = 'x'' OR 1=1 --'"
+          });
+        });
+
+        it('condition object compares non-string values as text', () => {
+          expectsql(sql.whereItemQuery(undefined, Sequelize.json({ a: true, b: null, c: 1.5, d: 10n })), {
+            postgres:
+              "(\"a\"#>>'{}') = 'true' AND (\"b\"#>>'{}') = 'null' AND (\"c\"#>>'{}') = '1.5' AND (\"d\"#>>'{}') = '10'"
+          });
+        });
+
         it('dot notation', () => {
           expectsql(sql.whereItemQuery(Sequelize.json('profile.id'), '1'), {
             postgres: "(\"profile\"#>>'{id}') = '1'"
